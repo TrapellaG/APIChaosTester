@@ -1,0 +1,6 @@
+@ReportAggregator_HostAddress = http://localhost:5148
+
+GET {{ReportAggregator_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

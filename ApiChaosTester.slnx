@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/analyzer/">
+    <Project Path="analyzer/Analyzer/Analyzer.csproj" />
+  </Folder>
+  <Folder Name="/chaos-service/">
+    <Project Path="chaos-service/ChaosService/ChaosService.csproj" />
+  </Folder>
+  <Folder Name="/gateway/">
+    <Project Path="gateway/Gateway/Gateway.csproj" />
+  </Folder>
+  <Folder Name="/load-tester/">
+    <Project Path="load-tester/LoadTester/LoadTester.csproj" />
+  </Folder>
+  <Folder Name="/report-aggregator/">
+    <Project Path="report-aggregator/ReportAggregator/ReportAggregator.csproj" />
+  </Folder>
+</Solution>
